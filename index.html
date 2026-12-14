@@ -39,7 +39,7 @@
     .filters button{border:1px solid var(--line);border-radius:30px;background:transparent;padding:9px 14px;font:10px var(--mono);letter-spacing:.04em;cursor:pointer}
     .filters button[aria-pressed="true"],.filters button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
     .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:20px;row-gap:46px}
-    .work-card{min-width:0}.work-card[hidden]{display:none}
+    .work-card{min-width:0}.work-card-double{grid-column:span 2}.work-card[hidden]{display:none}
     .work-image{margin:0;aspect-ratio:4/5;position:relative;overflow:hidden;background:linear-gradient(145deg,#e9e7e0,#d8d9d2);display:flex;align-items:center;justify-content:center}
     .work-image:before,.work-image:after{content:"";position:absolute;border:1px solid rgba(92,105,97,.18);border-radius:50%;width:55%;aspect-ratio:1;transform:rotate(-18deg)}
     .work-image:after{width:38%;transform:translate(24%,12%) rotate(28deg)}
@@ -119,8 +119,8 @@
     <div class="lightbox-bottom"><div class="zoom-controls" role="group" aria-label="Photo zoom controls"><button class="zoom-out" type="button" aria-label="Zoom out">−</button><button class="zoom-reset" type="button" aria-label="Reset zoom">100%</button><button class="zoom-in" type="button" aria-label="Zoom in">+</button></div><div class="lightbox-count" id="lightbox-count"></div></div>
   </div>  <script>
     const works = [
-      {title:"Guanyin's Eighteen Transformations",originalTitle:"观音十八变",year:"2023",size:"27.6 × 19.7 in",medium:"Mineral pigments on canvas",slug:"guanyin-eighteen-transformations",category:"painting",images:["guanyin-eighteen-transformations"]},
       {title:"An Immortal Caresses My Crown",originalTitle:"仙人抚我顶",year:"2023",size:"31.9 × 22.4 in",medium:"Mineral pigments on porcelain panel",slug:"immortal-caresses-my-crown",category:"painting",images:["immortal-caresses-my-crown"]},
+      {title:"Guanyin's Eighteen Transformations",originalTitle:"观音十八变",year:"2023",size:"27.6 × 19.7 in",medium:"Mineral pigments on canvas",slug:"guanyin-eighteen-transformations",category:"painting",images:["guanyin-eighteen-transformations"]},
       {title:"The One Who Dances",originalTitle:"舞人",year:"2023",size:"196.9 × 118.1 in",medium:"Acrylic paint on canvas",slug:"the-one-who-dances",category:"painting",images:["the-one-who-dances"]},
       {title:"Migrate",year:"2025",size:"47.2 × 70.9 in",medium:"Oil on organza",slug:"migrate",category:"painting",images:["photo-48"]},
       {title:"Untitled",year:"2025",medium:"Oil on canvas",slug:"untitled-after-embrace",category:"painting",images:["untitled-after-embrace"]},
@@ -201,7 +201,7 @@
     const planktonOrder={"plankton-13":0,"plankton-12":1,"plankton-11":2,"plankton-10":3,"plankton-09":4,"plankton-06":5,"plankton-05":6,"plankton-03":7,"plankton-01":8,"plankton-08":9,"plankton-07":10,"plankton-04":11,"plankton-02":12};
     works.sort(function(a,b){const planktonA=planktonOrder[a.slug],planktonB=planktonOrder[b.slug];if(planktonA!==undefined||planktonB!==undefined){if(planktonA===undefined)return -1;if(planktonB===undefined)return 1;return planktonA-planktonB;}const sortAs2025={"the-gaze":true,"untitled-after-embrace":true,"uncanny-and-the-secret-doll":true};const sortAs2024={"what-should-have-been-seen-yet-was-not":true};const yearA=sortAs2025[a.slug]?2025:(sortAs2024[a.slug]?2024:(Number(a.year)||0)),yearB=sortAs2025[b.slug]?2025:(sortAs2024[b.slug]?2024:(Number(b.year)||0));const orderA=yearOrder2024[a.slug],orderB=yearOrder2024[b.slug];if(yearA===2024&&yearB===2024&&orderA!==undefined&&orderB!==undefined)return orderA-orderB;const yearDelta=yearB-yearA;if(yearDelta)return yearDelta;if(yearA===2024)return (yearOrder2024[a.slug]??99)-(yearOrder2024[b.slug]??99);if(yearA===2026)return (yearOrder2026[a.slug]??99)-(yearOrder2026[b.slug]??99);if(yearA===2025)return (yearOrder2025[a.slug]??99)-(yearOrder2025[b.slug]??99);return 0;});
     works.forEach(function(item){
-      const card=document.createElement("article");card.className="work-card";card.dataset.categories=item.category;
+      const card=document.createElement("article");card.className="work-card"+(item.slug==="the-one-who-dances"?" work-card-double":"");card.dataset.categories=item.category;
       const figure=document.createElement("figure");figure.className="work-image";figure.dataset.image="assets/works/"+item.slug+".jpg";
       if(item.images&&item.images.length){
         figure.classList.add("has-photos");figure.setAttribute("role","button");figure.setAttribute("tabindex","0");figure.setAttribute("aria-label","View photos for "+item.title);
