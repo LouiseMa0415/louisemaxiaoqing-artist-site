@@ -25,6 +25,14 @@
     h1 span{display:block;font-size:.6em;letter-spacing:-.035em;margin-top:15px}
     .hero-copy{max-width:490px;color:#4e5651;font:16px/1.6 var(--serif)}
     .hero-meta{margin-top:24px;color:var(--muted);font:10px/1.7 var(--mono);letter-spacing:.04em}
+    .explore-menu{position:relative;display:inline-block;margin:0 0 18px;z-index:3;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+    .explore-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--ink)}
+    .explore-menu summary::-webkit-details-marker{display:none}
+    .explore-menu summary:after{content:"+";font:16px var(--sans)}
+    .explore-menu[open] summary:after{content:"−"}
+    .explore-links{position:absolute;top:calc(100% + 8px);left:0;min-width:190px;padding:8px;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 26px rgba(37,43,41,.1);display:grid}
+    .explore-links a{display:block;padding:9px 8px;letter-spacing:.08em;transition:background-color .2s,color .2s}
+    .explore-links a:hover,.explore-links a:focus-visible{background:#e5e6df;color:var(--ink)}
     .text-link{display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid var(--ink);padding:6px 0;margin-top:20px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     .text-link:after{content:'↗';font:15px var(--sans)}
     .hero-side{align-self:end;padding:0 0 3vh 0;max-width:270px;color:var(--muted);font:11px/1.7 var(--mono);letter-spacing:.04em;text-transform:uppercase}
@@ -90,6 +98,7 @@
       <div>
         <div class="eyebrow">Artist · Painter</div>
         <h1>Louise Ma<span>/ Ma Xiaoqing</span></h1>
+        <details class="explore-menu"><summary>Explore</summary><nav class="explore-links" aria-label="Explore sections"><a href="#works">Works</a><a href="#about">About the Artist</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav></details>
         
         <div class="hero-meta">PROVIDENCE, RHODE ISLAND · SHENZHEN, CHINA<br>RHODE ISLAND SCHOOL OF DESIGN · BFA PAINTING</div>
       </div>
@@ -222,6 +231,7 @@
     });
     document.querySelectorAll(".filters button").forEach(function(button){button.addEventListener("click",function(){const filter=button.dataset.filter;document.querySelectorAll(".filters button").forEach(function(other){other.setAttribute("aria-pressed",String(other===button))});document.querySelectorAll(".work-card").forEach(function(card){card.hidden=filter!=="all"&&!card.dataset.categories.split(" ").includes(filter)})})});
     const menuButton=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav");menuButton.addEventListener("click",function(){const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open))});nav.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false")})});
+    const exploreMenu=document.querySelector(".explore-menu");exploreMenu.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){exploreMenu.open=false})});
     const lightbox=document.getElementById("lightbox"),viewerImage=document.getElementById("lightbox-image"),viewerCaption=document.getElementById("lightbox-caption"),viewerCount=document.getElementById("lightbox-count"),imageFrame=lightbox.querySelector("figure"),zoomOutButton=lightbox.querySelector(".zoom-out"),zoomResetButton=lightbox.querySelector(".zoom-reset"),zoomInButton=lightbox.querySelector(".zoom-in");let activeWork=null,activePhoto=0,lastTrigger=null,zoomLevel=1,panX=0,panY=0,lastTapAt=0;const activePointers=new Map();let gesture=null;
     viewerImage.draggable=false;
     function applyZoom(next){zoomLevel=Math.max(1,Math.min(4,Math.round(next*100)/100));if(zoomLevel===1){panX=0;panY=0}const frame=imageFrame.getBoundingClientRect(),maxX=Math.max(0,(viewerImage.clientWidth*zoomLevel-frame.width)/2),maxY=Math.max(0,(viewerImage.clientHeight*zoomLevel-frame.height)/2);panX=Math.max(-maxX,Math.min(maxX,panX));panY=Math.max(-maxY,Math.min(maxY,panY));viewerImage.style.setProperty("--zoom",zoomLevel);viewerImage.style.setProperty("--pan-x",panX+"px");viewerImage.style.setProperty("--pan-y",panY+"px");viewerImage.classList.toggle("is-zoomed",zoomLevel>1);zoomResetButton.textContent=Math.round(zoomLevel*100)+"%";zoomOutButton.disabled=zoomLevel<=1;zoomInButton.disabled=zoomLevel>=4}
