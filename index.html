@@ -24,12 +24,12 @@
     h1{font:clamp(42px,5.9vw,88px)/.98 var(--serif);font-weight:400;letter-spacing:-.055em;margin:22px 0 18px}
     h1 span{display:block;font-size:.6em;letter-spacing:-.035em;margin-top:15px}
     .hero-copy{max-width:490px;color:#4e5651;font:16px/1.6 var(--serif)}
-    .hero-meta{margin-top:24px;color:var(--muted);font:11px/1.7 var(--mono);letter-spacing:.04em}
+    .hero-meta{margin-top:24px;color:var(--muted);font:10px/1.7 var(--mono);letter-spacing:.04em}
     .text-link{display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid var(--ink);padding:6px 0;margin-top:20px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     .text-link:after{content:'↗';font:15px var(--sans)}
     .hero-side{align-self:end;padding:0 0 3vh 0;max-width:270px;color:var(--muted);font:11px/1.7 var(--mono);letter-spacing:.04em;text-transform:uppercase}
     .piece-title{display:block;font:18px var(--serif);font-weight:400}
-    .piece-meta{display:block;color:var(--muted);font:11px/1.5 var(--mono);letter-spacing:.025em}
+    .piece-meta{display:block;color:var(--muted);font:10px/1.5 var(--mono);letter-spacing:.025em}
     section{scroll-margin-top:30px}
     .works-section{padding:92px 0 112px;border-top:1px solid var(--line)}
     .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
@@ -58,12 +58,12 @@
     .cv-layout>.section-kicker{font-size:13px;margin-bottom:28px}
     .cv-content{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.8fr);gap:6%}
     .cv-group{min-width:0;padding:17px 0 20px;margin:0;border-top:1px solid var(--line)}
-    .cv-group h3{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 14px}
-    .cv-entry{margin:0}.cv-entry strong{display:block;font:15px var(--serif);font-weight:400}.cv-entry span{display:block;font:11px/1.6 var(--mono);color:var(--muted);margin-top:4px}
+    .cv-group h3{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 14px}
+    .cv-entry{margin:0}.cv-entry strong{display:block;font:15px var(--serif);font-weight:400}.cv-entry span{display:block;font:10px/1.6 var(--mono);color:var(--muted);margin-top:4px}
     .cv-entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
     .cv-entry-grid .cv-entry{padding:0 0 14px;border-bottom:1px solid var(--line)}
     .cv-subgroups{display:grid;grid-template-columns:minmax(145px,.7fr) minmax(0,2fr);gap:34px}
-    .cv-subgroup{min-width:0}.cv-subgroup h4{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+    .cv-subgroup{min-width:0}.cv-subgroup h4{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
     .contact-section{border-top:1px solid var(--line);padding:45px 0 35px;display:flex;justify-content:space-between;gap:20px;align-items:end}
     .contact-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;margin-top:2px}
     .contact-email{display:inline-block;color:var(--ink);text-decoration:none;font:15px/1.5 var(--mono);letter-spacing:.02em}.contact-email:hover{text-decoration:underline;text-underline-offset:4px}
@@ -92,12 +92,11 @@
         <h1>Louise Ma<span>/ Ma Xiaoqing</span></h1>
         
         <div class="hero-meta">PROVIDENCE, RHODE ISLAND · SHENZHEN, CHINA<br>RHODE ISLAND SCHOOL OF DESIGN · BFA PAINTING</div>
-        <a class="text-link" href="#works">Explore the works</a>
       </div>
     </section>
     <section class="works-section" id="works">
       <div class="shell">
-        <div class="section-head"><div><div class="section-kicker">Selected and ongoing works</div><h2>Works</h2></div><div class="filters" role="group" aria-label="Filter works"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="painting" aria-pressed="false">Painting</button><button type="button" data-filter="printmaking" aria-pressed="false">Printmaking</button></div></div>
+        <div class="section-head"><div><div class="section-kicker">Selected and ongoing works</div><h2>Works</h2></div><div class="filters" role="group" aria-label="Filter works"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="painting" aria-pressed="false">Painting</button><button type="button" data-filter="printmaking" aria-pressed="false">Printmaking</button><button type="button" data-filter="mixed-media" aria-pressed="false">Mixed Media</button></div></div>
         <div class="gallery" id="gallery" aria-live="polite"></div>
       </div>
     </section>
@@ -121,7 +120,7 @@
     <div class="lightbox-bottom"><div class="zoom-controls" role="group" aria-label="Photo zoom controls"><button class="zoom-out" type="button" aria-label="Zoom out">−</button><button class="zoom-reset" type="button" aria-label="Reset zoom">100%</button><button class="zoom-in" type="button" aria-label="Zoom in">+</button></div><div class="lightbox-count" id="lightbox-count"></div></div>
   </div>  <script>
     const works = [
-      {title:"An Immortal Caresses My Crown",originalTitle:"仙人抚我顶",year:"2023",size:"31.9 × 22.4 in",medium:"Mineral pigments on porcelain panel",slug:"immortal-caresses-my-crown",category:"painting",images:["immortal-caresses-my-crown"]},
+      {title:"An Immortal Caresses My Crown",originalTitle:"仙人抚我顶",year:"2023",size:"31.9 × 22.4 in",medium:"Mineral pigments on porcelain panel",slug:"immortal-caresses-my-crown",category:"mixed-media",images:["immortal-caresses-my-crown"]},
       {title:"Guanyin's Eighteen Transformations",originalTitle:"观音十八变",year:"2023",size:"27.6 × 19.7 in",medium:"Mineral pigments on canvas",slug:"guanyin-eighteen-transformations",category:"painting",images:["guanyin-eighteen-transformations"]},
       {title:"The One Who Dances",originalTitle:"舞人",year:"2023",size:"196.9 × 118.1 in",medium:"Acrylic paint on canvas",slug:"the-one-who-dances",category:"painting",images:["the-one-who-dances"]},
       {title:"Migrate",year:"2025",size:"47.2 × 70.9 in",medium:"Oil on organza",slug:"migrate",category:"painting",images:["photo-48"]},
@@ -134,14 +133,14 @@
       {title:"Untitled",year:"2025",size:"18 × 24 in",medium:"Oil on organza",slug:"untitled-2025-18x24",category:"painting",images:["photo-42"]},
       {title:"Who Set the World Ablaze?",year:"2025",size:"8 × 10 in",medium:"Mineral pigments, gold leaf, graphite on canvas",slug:"who-set-the-world-ablaze",category:"painting",images:["who-set-the-world-ablaze"]},
       {title:"Made in Oriental Fantasy",year:"2025",size:"48.0 × 35.8 in",medium:"Oil on canvas",slug:"made-in-oriental-fantasy",category:"painting",images:["photo-24"]},
-      {title:"Tales I",year:"2025",medium:"Ink, plaster, chiffon",slug:"tales-1",category:"painting",images:["photo-45"],series:"Tales"},
-      {title:"Tales II",year:"2025",medium:"Ink, plaster, chiffon",slug:"tales-2",category:"painting",images:["tales-2"],series:"Tales"},
-      {title:"Returning Home I",year:"2025",size:"9.8 × 7.9 in",medium:"Photo transfer, oil paint, acrylic sheet",slug:"returning-home-2",category:"painting",images:["tales-2-front","tales-2-detail-2"],series:"Returning Home"},
-      {title:"Returning Home II",year:"2025",size:"7.9 × 5.9 in",medium:"Photo transfer, oil paint, acrylic sheet",slug:"returning-home",category:"painting",images:["photo-14","photo-07"],series:"Returning Home"},
-      {title:"Passing Like a Memory",originalTitle:"如记忆一般流逝",year:"2024",size:"45.3 × 75.2 in",medium:"Polyester, cotton, straw",slug:"uncanny-and-the-secret-doll",category:"painting",images:["photo-51","photo-50"]},
-      {title:"The Myth of the Food Chain",originalTitle:"食物链迷思",year:"2026",medium:"Found animal toys and resin",slug:"the-myth-of-the-food-chain",category:"painting",images:["photo-64","photo-65","photo-66","photo-67","photo-68","photo-69","photo-70"]},
-      {title:"A Stone",originalTitle:"一块石头",year:"2026",medium:"Oil on organza, resin",slug:"a-stone",category:"painting",images:["photo-03","photo-19","photo-22","photo-32","photo-49"]},
-      {title:"A Mermaid Cast Ashore",originalTitle:"上岸的人鱼",year:"2026",medium:"Digital art and 3D modeling",slug:"a-mermaid-cast-ashore",category:"painting",images:["mermaid-ashore-2","mermaid-ashore-1","mermaid-ashore-3","mermaid-ashore-4","mermaid-ashore-5"]},
+      {title:"Tales I",year:"2025",medium:"Ink and gesso on chiffon",slug:"tales-1",category:"mixed-media",images:["photo-45"],series:"Tales"},
+      {title:"Tales II",year:"2025",medium:"Ink and gesso on chiffon",slug:"tales-2",category:"mixed-media",images:["tales-2"],series:"Tales"},
+      {title:"Returning Home I",year:"2025",size:"9.8 × 7.9 in",medium:"Photo transfer, oil paint, acrylic sheet",slug:"returning-home-2",category:"mixed-media",images:["tales-2-front","tales-2-detail-2"],series:"Returning Home"},
+      {title:"Returning Home II",year:"2025",size:"7.9 × 5.9 in",medium:"Photo transfer, oil paint, acrylic sheet",slug:"returning-home",category:"mixed-media",images:["photo-14","photo-07"],series:"Returning Home"},
+      {title:"Passing Like a Memory",originalTitle:"如记忆一般流逝",year:"2024",size:"45.3 × 75.2 in",medium:"Polyester, cotton, straw",slug:"uncanny-and-the-secret-doll",category:"mixed-media",images:["photo-51","photo-50"]},
+      {title:"The Myth of the Food Chain",originalTitle:"食物链迷思",year:"2026",medium:"Found animal toys and resin",slug:"the-myth-of-the-food-chain",category:"mixed-media",images:["photo-64","photo-65","photo-66","photo-67","photo-68","photo-69","photo-70"]},
+      {title:"A Stone",originalTitle:"一块石头",year:"2026",medium:"Oil on organza, resin",slug:"a-stone",category:"mixed-media",images:["photo-03","photo-19","photo-22","photo-32","photo-49"]},
+      {title:"A Mermaid Cast Ashore",originalTitle:"上岸的人鱼",year:"2026",medium:"Digital art and 3D modeling",slug:"a-mermaid-cast-ashore",category:"mixed-media",images:["mermaid-ashore-2","mermaid-ashore-1","mermaid-ashore-3","mermaid-ashore-4","mermaid-ashore-5"]},
       {title:"Palm Motif I",year:"2025",medium:"Printmaking",slug:"palm-motif-1",category:"printmaking",images:["photo-04"],series:"Palm Motif"},
       {title:"Palm Motif II",year:"2025",medium:"Printmaking",slug:"palm-motif-2",category:"printmaking",images:["photo-17"],series:"Palm Motif"},
       {title:"Blue Passage I",year:"2025",medium:"Printmaking",slug:"photo-blue-passage",category:"printmaking",images:["photo-05"],series:"Blue Passage"},
@@ -157,10 +156,10 @@
       ,
       ,
       {title:"Falling Woman",year:"2025",medium:"Printmaking",slug:"woman-in-freefall",category:"printmaking",images:["photo-20"]},
-      {title:"Sophia Stones",year:"2025",medium:"Oil on canvas, plastic patches, photo transfer",slug:"sophia-stones",category:"painting",images:["photo-21"]},
-      {title:"Resting on an Old Lounge Chair",originalTitle:"休息在旧躺椅上",year:"2025",size:"15.0 × 74.8 × 11.8 in",medium:"Fabric, cotton, straw, plastic",slug:"what-should-have-been-seen-yet-was-not",category:"painting",images:["seen-installation-1","seen-installation-2-revised","seen-installation-3"]},
+      {title:"Sepia Stone",year:"2025",medium:"Oil on canvas, plastic patches, photo transfer",slug:"sepia-stone",category:"painting",images:["photo-21"]},
+      {title:"Resting on an Old Lounge Chair",originalTitle:"休息在旧躺椅上",year:"2025",size:"15.0 × 74.8 × 11.8 in",medium:"Fabric, cotton, straw, plastic",slug:"what-should-have-been-seen-yet-was-not",category:"mixed-media",images:["seen-installation-1","seen-installation-2-revised","seen-installation-3"]},
       {title:"What Are We?",year:"2026",size:"30 × 30 in",medium:"Oil on organza",slug:"what-are-we",category:"painting",images:["photo-29"]},
-      {title:"Phase of the Moon",year:"2026",medium:"Chalk and colored pencil on leather, with cutwork",slug:"phase-of-the-moon",category:"painting",images:["photo-33","photo-35"]},
+      {title:"Phase of the Moon",year:"2026",medium:"Chalk and colored pencil on leather, with cutwork",slug:"phase-of-the-moon",category:"mixed-media",images:["photo-33","photo-35"]},
       {title:"what are u",year:"2026",size:"36 × 36 in",medium:"Oil on organza",slug:"what-are-u",category:"painting",images:["photo-34"]},
       {title:"Flame I",year:"2026",medium:"Oil on fabric",slug:"flame-1",category:"painting",images:["flame-new-main","photo-59"],series:"Flame"},
       {title:"Flame II",year:"2026",medium:"Oil on fabric",slug:"flame-2",category:"painting",images:["photo-61","photo-59"],series:"Flame"},
@@ -172,34 +171,34 @@
       {title:"Blue Passage",year:"2025",size:"18 × 24 in",medium:"Oil on organza",slug:"blue-passage-oil",category:"painting",images:["photo-47"]},
 
       {title:"Migrate 2",year:"2025",medium:"Printmaking",slug:"untitled-printmaking-2025-579",category:"printmaking",images:["printmaking-2025-579"]},
-      {title:"Plankton 5",originalTitle:"蜉蝣5",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-01",category:"painting",images:["plankton-01"],series:"Plankton"},
-      {title:"Plankton 1",originalTitle:"蜉蝣1",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-02",category:"painting",images:["plankton-02"],series:"Plankton"},
-      {title:"Plankton 6",originalTitle:"蜉蝣6",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-03",category:"painting",images:["plankton-03"],series:"Plankton"},
-      {title:"Plankton 2",originalTitle:"蜉蝣2",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-04",category:"painting",images:["plankton-04"],series:"Plankton"},
-      {title:"Plankton 7",originalTitle:"蜉蝣7",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-05",category:"painting",images:["plankton-05"],series:"Plankton"},
-      {title:"Plankton 8",originalTitle:"蜉蝣8",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-06",category:"painting",images:["plankton-06"],series:"Plankton"},
-      {title:"Plankton 3",originalTitle:"蜉蝣3",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-07",category:"painting",images:["plankton-07"],series:"Plankton"},
-      {title:"Plankton 4",originalTitle:"蜉蝣4",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-08",category:"painting",images:["plankton-08"],series:"Plankton"},
-      {title:"Plankton 9",originalTitle:"蜉蝣9",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-09",category:"painting",images:["plankton-09"],series:"Plankton"},
-      {title:"Plankton 10",originalTitle:"蜉蝣10",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-10",category:"painting",images:["plankton-10"],series:"Plankton"},
-      {title:"Plankton 11",originalTitle:"蜉蝣11",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-11",category:"painting",images:["plankton-11"],series:"Plankton"},
-      {title:"Plankton 12",originalTitle:"蜉蝣12",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-12",category:"painting",images:["plankton-12"],series:"Plankton"},
-      {title:"Plankton 13",originalTitle:"蜉蝣13",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-13",category:"painting",images:["plankton-13"],series:"Plankton"},
+      {title:"Plankton 5",originalTitle:"蜉蝣5",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-01",category:"mixed-media",images:["plankton-01"],series:"Plankton"},
+      {title:"Plankton 1",originalTitle:"蜉蝣1",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-02",category:"mixed-media",images:["plankton-02"],series:"Plankton"},
+      {title:"Plankton 6",originalTitle:"蜉蝣6",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-03",category:"mixed-media",images:["plankton-03"],series:"Plankton"},
+      {title:"Plankton 2",originalTitle:"蜉蝣2",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-04",category:"mixed-media",images:["plankton-04"],series:"Plankton"},
+      {title:"Plankton 7",originalTitle:"蜉蝣7",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-05",category:"mixed-media",images:["plankton-05"],series:"Plankton"},
+      {title:"Plankton 8",originalTitle:"蜉蝣8",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-06",category:"mixed-media",images:["plankton-06"],series:"Plankton"},
+      {title:"Plankton 3",originalTitle:"蜉蝣3",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-07",category:"mixed-media",images:["plankton-07"],series:"Plankton"},
+      {title:"Plankton 4",originalTitle:"蜉蝣4",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-08",category:"mixed-media",images:["plankton-08"],series:"Plankton"},
+      {title:"Plankton 9",originalTitle:"蜉蝣9",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-09",category:"mixed-media",images:["plankton-09"],series:"Plankton"},
+      {title:"Plankton 10",originalTitle:"蜉蝣10",year:"2023",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-10",category:"mixed-media",images:["plankton-10"],series:"Plankton"},
+      {title:"Plankton 11",originalTitle:"蜉蝣11",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-11",category:"mixed-media",images:["plankton-11"],series:"Plankton"},
+      {title:"Plankton 12",originalTitle:"蜉蝣12",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-12",category:"mixed-media",images:["plankton-12"],series:"Plankton"},
+      {title:"Plankton 13",originalTitle:"蜉蝣13",year:"2024",size:"7.9 × 11.8 in",medium:"Mineral pigments on porcelain panel",slug:"plankton-13",category:"mixed-media",images:["plankton-13"],series:"Plankton"},
       {title:"Untitled",year:"2024",size:"34 × 48 in",medium:"Oil on canvas",slug:"untitled-2024-34x48",category:"painting",images:["untitled-2024-34x48"]},
-      {title:"Flow I",year:"2024",size:"12 × 12 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-I",category:"painting",images:["ceramic-2024-1"],series:"Flow"},
-      {title:"Flow II",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-II",category:"painting",images:["ceramic-2024-2"],series:"Flow"},
-      {title:"Flow III",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-III",category:"painting",images:["ceramic-2024-3"],series:"Flow"},
-      {title:"Flow IV",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-IV",category:"painting",images:["ceramic-2024-4"],series:"Flow"},
-      {title:"Flow V",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-V",category:"painting",images:["ceramic-2024-5"],series:"Flow"},
-      {title:"Flow VI",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-VI",category:"painting",images:["ceramic-2024-6"],series:"Flow"},
-      {title:"Iris",originalTitle:"鸢尾",year:"2024",medium:"Ceramics",slug:"iris-2024",category:"painting",images:["iris-2024"]},
-      {title:"Bird and Cloud",year:"2024",medium:"Ceramics",slug:"bird-and-cloud",category:"painting",images:["bird-and-cloud-1","bird-and-cloud-2"]},
-      {title:"Snow and Pine",year:"2024",medium:"Ceramics",slug:"snow-and-pine",category:"painting",images:["snow-and-pine-1","snow-and-pine-2"]},
+      {title:"Flow I",year:"2024",size:"12 × 12 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-I",category:"mixed-media",images:["ceramic-2024-1"],series:"Flow"},
+      {title:"Flow II",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-II",category:"mixed-media",images:["ceramic-2024-2"],series:"Flow"},
+      {title:"Flow III",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-III",category:"mixed-media",images:["ceramic-2024-3"],series:"Flow"},
+      {title:"Flow IV",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-IV",category:"mixed-media",images:["ceramic-2024-4"],series:"Flow"},
+      {title:"Flow V",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-V",category:"mixed-media",images:["ceramic-2024-5"],series:"Flow"},
+      {title:"Flow VI",year:"2024",size:"6 × 6 in",medium:"Mineral pigments on porcelain panel",slug:"untitled-2024-VI",category:"mixed-media",images:["ceramic-2024-6"],series:"Flow"},
+      {title:"Iris",originalTitle:"鸢尾",year:"2024",medium:"Ceramics",slug:"iris-2024",category:"mixed-media",images:["iris-2024"]},
+      {title:"Bird and Cloud",year:"2024",medium:"Ceramics",slug:"bird-and-cloud",category:"mixed-media",images:["bird-and-cloud-1-expanded","bird-and-cloud-2"]},
+      {title:"Snow and Pine",year:"2024",medium:"Ceramics",slug:"snow-and-pine",category:"mixed-media",images:["snow-and-pine-1","snow-and-pine-2"]},
     ];
     const gallery=document.getElementById("gallery");
     const yearOrder2026={"what-are-we":0,"what-are-u":1,"have-you-seen-sunlit-green-fields":2,"phase-of-the-moon":3,"flame":4,"flame-1":5,"flame-2":6,"flame-3":7,"flame-4":8,"the-myth-of-the-food-chain":9,"a-stone":10,"a-mermaid-cast-ashore":11};
     const yearOrder2024={"what-should-have-been-seen-yet-was-not":0,"iris-2024":1,"bird-and-cloud":2,"snow-and-pine":3,"untitled-2024-34x48":4,"untitled-2024-I":5,"untitled-2024-II":6,"untitled-2024-III":7,"untitled-2024-IV":8,"untitled-2024-V":9,"untitled-2024-VI":10};
-    const yearOrder2025={"migrate":0,"the-portrait-of-us-painting":1,"escape-to-utopia":2,"who-set-the-world-ablaze":3,"blue-passage-oil":4,"untitled-2025-18x24":5,"the-flooding-of-jinshan-temple":6,"sophia-stones":7,"the-gaze":8,"tales-1":9,"tales-2":10,"returning-home-2":11,"returning-home":12,"untitled-after-embrace":13,"embrace-the-unconditioned-self":14,"made-in-oriental-fantasy":15,"untitled-printmaking-2025-579":16,"escape-to-utopia-print":17,"windborne":18,"falling-water-taihu-stone":19,"photo-blue-passage":20,"blue-passage-2":21,"moth-1":22,"moth-2":23,"moth-3":24,"moth-4":25,"palm-motif-1":26,"palm-motif-2":27,"sheep-and-cows":28,"sheep-and-cows-2":29,"woman-in-freefall":30,"untitled-2024-34x48":31,"uncanny-and-the-secret-doll":32};
+    const yearOrder2025={"migrate":0,"the-portrait-of-us-painting":1,"escape-to-utopia":2,"who-set-the-world-ablaze":3,"blue-passage-oil":4,"untitled-2025-18x24":5,"the-flooding-of-jinshan-temple":6,"sepia-stone":7,"the-gaze":8,"tales-1":9,"tales-2":10,"returning-home-2":11,"returning-home":12,"untitled-after-embrace":13,"embrace-the-unconditioned-self":14,"made-in-oriental-fantasy":15,"untitled-printmaking-2025-579":16,"escape-to-utopia-print":17,"windborne":18,"falling-water-taihu-stone":19,"photo-blue-passage":20,"blue-passage-2":21,"moth-1":22,"moth-2":23,"moth-3":24,"moth-4":25,"palm-motif-1":26,"palm-motif-2":27,"sheep-and-cows":28,"sheep-and-cows-2":29,"woman-in-freefall":30,"untitled-2024-34x48":31,"uncanny-and-the-secret-doll":32};
     const planktonOrder={"plankton-13":0,"plankton-12":1,"plankton-11":2,"plankton-10":3,"plankton-09":4,"plankton-06":5,"plankton-05":6,"plankton-03":7,"plankton-01":8,"plankton-08":9,"plankton-07":10,"plankton-04":11,"plankton-02":12};
     works.sort(function(a,b){const planktonA=planktonOrder[a.slug],planktonB=planktonOrder[b.slug];if(planktonA!==undefined||planktonB!==undefined){if(planktonA===undefined)return -1;if(planktonB===undefined)return 1;return planktonA-planktonB;}const sortAs2025={"the-gaze":true,"untitled-after-embrace":true,"uncanny-and-the-secret-doll":true};const sortAs2024={"what-should-have-been-seen-yet-was-not":true};const yearA=sortAs2025[a.slug]?2025:(sortAs2024[a.slug]?2024:(Number(a.year)||0)),yearB=sortAs2025[b.slug]?2025:(sortAs2024[b.slug]?2024:(Number(b.year)||0));const orderA=yearOrder2024[a.slug],orderB=yearOrder2024[b.slug];if(yearA===2024&&yearB===2024&&orderA!==undefined&&orderB!==undefined)return orderA-orderB;const yearDelta=yearB-yearA;if(yearDelta)return yearDelta;if(yearA===2024)return (yearOrder2024[a.slug]??99)-(yearOrder2024[b.slug]??99);if(yearA===2026)return (yearOrder2026[a.slug]??99)-(yearOrder2026[b.slug]??99);if(yearA===2025)return (yearOrder2025[a.slug]??99)-(yearOrder2025[b.slug]??99);return 0;});
     works.forEach(function(item){
