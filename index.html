@@ -25,13 +25,14 @@
     h1 span{display:block;font-size:.6em;letter-spacing:-.035em;margin-top:15px}
     .hero-copy{max-width:490px;color:#4e5651;font:16px/1.6 var(--serif)}
     .hero-meta{margin-top:24px;color:var(--muted);font:10px/1.7 var(--mono);letter-spacing:.04em}
-    .explore-menu{position:relative;display:inline-block;margin:0 0 18px;z-index:3;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
-    .explore-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--ink)}
+    .explore-menu{position:relative;display:inline-block;margin:18px 0 0;z-index:3;font:13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+    .explore-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;min-width:180px;padding:12px 16px;border:1px solid var(--line);background:#e5e6df;transition:background-color .2s,color .2s}
+    .explore-menu summary:hover{background:var(--ink);color:var(--paper)}
     .explore-menu summary::-webkit-details-marker{display:none}
-    .explore-menu summary:after{content:"+";font:16px var(--sans)}
-    .explore-menu[open] summary:after{content:"−"}
-    .explore-links{position:absolute;top:calc(100% + 8px);left:0;min-width:190px;padding:8px;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 26px rgba(37,43,41,.1);display:grid}
-    .explore-links a{display:block;padding:9px 8px;letter-spacing:.08em;transition:background-color .2s,color .2s}
+    .explore-menu summary:after{content:"⌄";font:20px/1 var(--sans)}
+    .explore-menu[open] summary:after{content:"⌃"}
+    .explore-links{position:absolute;top:calc(100% + 4px);left:0;min-width:100%;padding:6px;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 26px rgba(37,43,41,.1);display:grid}
+    .explore-links a{display:block;padding:10px 10px;letter-spacing:.08em;transition:background-color .2s,color .2s}
     .explore-links a:hover,.explore-links a:focus-visible{background:#e5e6df;color:var(--ink)}
     .text-link{display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid var(--ink);padding:6px 0;margin-top:20px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     .text-link:after{content:'↗';font:15px var(--sans)}
@@ -98,9 +99,9 @@
       <div>
         <div class="eyebrow">Artist · Painter</div>
         <h1>Louise Ma<span>/ Ma Xiaoqing</span></h1>
-        <details class="explore-menu"><summary>Explore</summary><nav class="explore-links" aria-label="Explore sections"><a href="#works">Works</a><a href="#about">About the Artist</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav></details>
         
         <div class="hero-meta">PROVIDENCE, RHODE ISLAND · SHENZHEN, CHINA<br>RHODE ISLAND SCHOOL OF DESIGN · BFA PAINTING</div>
+        <details class="explore-menu"><summary>Explore</summary><nav class="explore-links" aria-label="Explore sections"><a href="#works">Works</a><a href="#about">About the Artist</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav></details>
       </div>
     </section>
     <section class="works-section" id="works">
