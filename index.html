@@ -11,8 +11,8 @@
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{position:relative;isolation:isolate;margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55}
-    body:before,body:after{content:"";position:absolute;pointer-events:none;top:0;left:0;width:100%;height:clamp(780px,calc(58vh + 250px),1160px)}
-    body:before{z-index:-2;background:url("assets/works/escape-to-utopia-main.jpg") center 38%/cover no-repeat;opacity:.88}
+    body:before,body:after{content:"";position:absolute;pointer-events:none;top:0;left:0;width:100%;height:max(620px,calc(58vh + 95px))}
+    body:before{z-index:-2;background:url("assets/works/escape-to-utopia-main.jpg") center 38%/cover no-repeat;opacity:.84}
     body:after{z-index:-1;background:linear-gradient(to bottom,rgba(244,242,236,.2) 0%,rgba(244,242,236,.3) 38%,rgba(244,242,236,.68) 73%,var(--paper) 100%)}
     a{color:inherit;text-decoration:none}
     button{font:inherit;color:inherit}
@@ -28,13 +28,6 @@
     h1 span{display:block;font-size:.6em;letter-spacing:-.035em;margin-top:15px}
     .hero-copy{max-width:490px;color:#4e5651;font:16px/1.6 var(--serif)}
     .hero-meta{margin-top:34px;color:var(--muted);font:10px/1.9 var(--mono);letter-spacing:.04em}
-    .explore-menu{position:relative;display:inline-block;margin:32px 0 0;z-index:3;font:13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
-    .explore-menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;padding:7px 0 8px;border:0;border-bottom:1px solid rgba(37,43,41,.55);background:transparent;transition:color .2s,border-color .2s}
-    .explore-menu summary:hover{color:var(--green);border-color:var(--green)}
-    .explore-menu summary::-webkit-details-marker{display:none}
-    .explore-links{position:absolute;top:50%;left:calc(100% + 18px);transform:translateY(-50%);min-width:210px;padding:7px;background:rgba(244,242,236,.96);border:1px solid rgba(37,43,41,.18);box-shadow:0 10px 26px rgba(37,43,41,.1);backdrop-filter:blur(8px);display:grid}
-    .explore-links a{display:block;padding:10px 10px;letter-spacing:.08em;transition:background-color .2s,color .2s}
-    .explore-links a:hover,.explore-links a:focus-visible{background:#e5e6df;color:var(--ink)}
     .text-link{display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid var(--ink);padding:6px 0;margin-top:20px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     .text-link:after{content:'↗';font:15px var(--sans)}
     .hero-side{align-self:end;padding:0 0 3vh 0;max-width:270px;color:var(--muted);font:11px/1.7 var(--mono);letter-spacing:.04em;text-transform:uppercase}
@@ -79,7 +72,7 @@
     .contact-email{display:inline-block;color:var(--ink);text-decoration:none;font:15px/1.5 var(--mono);letter-spacing:.02em}.contact-email:hover{text-decoration:underline;text-underline-offset:4px}
     footer{border-top:1px solid var(--line);padding:17px 0 24px;display:flex;justify-content:space-between;color:var(--muted);font:10px var(--mono);letter-spacing:.04em}
     @media(max-width:900px){.hero{grid-template-columns:1fr .5fr;gap:5%}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid{gap:7%}}
-    @media(max-width:640px){.shell{width:min(100% - 32px,520px)}.topbar{height:65px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 20px 22px;background:var(--paper);border-bottom:1px solid var(--line);z-index:10;flex-direction:column;align-items:flex-start;gap:18px}.nav.open{display:flex}.hero{min-height:auto;grid-template-columns:1fr;padding:7vh 0 7vh;gap:18px}.hero h1{margin:26px 0 22px}.hero-meta{margin-top:30px}.explore-menu{margin-top:28px}.explore-links{left:calc(100% + 12px);min-width:0;width:min(190px,calc(100vw - 140px))}body:before{background-position:center 38%}.section-head{align-items:flex-start;flex-direction:column}.works-section{padding:68px 0 78px}.works-section h2{font-size:34px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:30px}.work-image{aspect-ratio:4/5}.work-card-double .work-image{aspect-ratio:5/3}.piece-title{font-size:16px;line-height:1.25}.piece-title .original{font-size:clamp(10px,3vw,11px);letter-spacing:-.03em;white-space:nowrap}.about-section{padding:42px 0}.about-label{margin-bottom:18px}.about-grid{grid-template-columns:1fr;gap:22px}.about-grid .cv-portrait{max-width:200px;margin:0}.cv-section{padding:50px 0}.cv-layout>.section-kicker{margin-bottom:20px}.cv-content{grid-template-columns:1fr;gap:22px}.cv-subgroups{grid-template-columns:1fr;gap:20px}.about-text{font-size:15px}.cv-portrait{max-width:200px;margin-top:20px}.cv-entry-grid{grid-template-columns:1fr;gap:14px}.cv-group{padding-bottom:18px}.contact-section{align-items:flex-start;flex-direction:column}.contact-links{flex-direction:column;gap:8px}.contact-email{font-size:14px}footer{flex-direction:column;gap:8px}}
+    @media(max-width:640px){.shell{width:min(100% - 32px,520px)}.topbar{height:65px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 20px 22px;background:var(--paper);border-bottom:1px solid var(--line);z-index:10;flex-direction:column;align-items:flex-start;gap:18px}.nav.open{display:flex}.hero{min-height:auto;grid-template-columns:1fr;padding:7vh 0 7vh;gap:18px}.hero h1{margin:26px 0 22px}.hero-meta{margin-top:30px}body:before,body:after{height:600px}body:before{background-position:center 38%}.section-head{align-items:flex-start;flex-direction:column}.works-section{padding:68px 0 78px}.works-section h2{font-size:34px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:30px}.work-image{aspect-ratio:4/5}.work-card-double .work-image{aspect-ratio:5/3}.piece-title{font-size:16px;line-height:1.25}.piece-title .original{font-size:clamp(10px,3vw,11px);letter-spacing:-.03em;white-space:nowrap}.about-section{padding:42px 0}.about-label{margin-bottom:18px}.about-grid{grid-template-columns:1fr;gap:22px}.about-grid .cv-portrait{max-width:200px;margin:0}.cv-section{padding:50px 0}.cv-layout>.section-kicker{margin-bottom:20px}.cv-content{grid-template-columns:1fr;gap:22px}.cv-subgroups{grid-template-columns:1fr;gap:20px}.about-text{font-size:15px}.cv-portrait{max-width:200px;margin-top:20px}.cv-entry-grid{grid-template-columns:1fr;gap:14px}.cv-group{padding-bottom:18px}.contact-section{align-items:flex-start;flex-direction:column}.contact-links{flex-direction:column;gap:8px}.contact-email{font-size:14px}footer{flex-direction:column;gap:8px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
     .cv-portrait{margin:22px 0 0;max-width:220px}.cv-portrait img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center 40%;filter:grayscale(100%)}.cv-portrait figcaption{margin-top:7px;color:var(--muted);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     .work-image.has-photos{cursor:zoom-in;background:var(--paper)}.work-image.has-photos:before,.work-image.has-photos:after{display:none}.work-image.has-photos img{transition:transform .4s}.work-image.has-photos:hover img{transform:scale(1.025)}
@@ -98,11 +91,9 @@
   <main>
     <section class="hero shell" id="top">
       <div>
-        <div class="eyebrow">Artist · Painter</div>
         <h1>Louise Ma<span>/ Ma Xiaoqing</span></h1>
         
         <div class="hero-meta">PROVIDENCE, RHODE ISLAND · SHENZHEN, CHINA<br>RHODE ISLAND SCHOOL OF DESIGN · BFA PAINTING</div>
-        <details class="explore-menu"><summary>Explore</summary><nav class="explore-links" aria-label="Explore sections"><a href="#works">Works</a><a href="#about">About the Artist</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav></details>
       </div>
     </section>
     <section class="works-section" id="works">
@@ -233,7 +224,6 @@
     });
     document.querySelectorAll(".filters button").forEach(function(button){button.addEventListener("click",function(){const filter=button.dataset.filter;document.querySelectorAll(".filters button").forEach(function(other){other.setAttribute("aria-pressed",String(other===button))});document.querySelectorAll(".work-card").forEach(function(card){card.hidden=filter!=="all"&&!card.dataset.categories.split(" ").includes(filter)})})});
     const menuButton=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav");menuButton.addEventListener("click",function(){const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open))});nav.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false")})});
-    const exploreMenu=document.querySelector(".explore-menu");exploreMenu.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){exploreMenu.open=false})});
     const lightbox=document.getElementById("lightbox"),viewerImage=document.getElementById("lightbox-image"),viewerCaption=document.getElementById("lightbox-caption"),viewerCount=document.getElementById("lightbox-count"),imageFrame=lightbox.querySelector("figure"),zoomOutButton=lightbox.querySelector(".zoom-out"),zoomResetButton=lightbox.querySelector(".zoom-reset"),zoomInButton=lightbox.querySelector(".zoom-in");let activeWork=null,activePhoto=0,lastTrigger=null,zoomLevel=1,panX=0,panY=0,lastTapAt=0;const activePointers=new Map();let gesture=null;
     viewerImage.draggable=false;
     function applyZoom(next){zoomLevel=Math.max(1,Math.min(4,Math.round(next*100)/100));if(zoomLevel===1){panX=0;panY=0}const frame=imageFrame.getBoundingClientRect(),maxX=Math.max(0,(viewerImage.clientWidth*zoomLevel-frame.width)/2),maxY=Math.max(0,(viewerImage.clientHeight*zoomLevel-frame.height)/2);panX=Math.max(-maxX,Math.min(maxX,panX));panY=Math.max(-maxY,Math.min(maxY,panY));viewerImage.style.setProperty("--zoom",zoomLevel);viewerImage.style.setProperty("--pan-x",panX+"px");viewerImage.style.setProperty("--pan-y",panY+"px");viewerImage.classList.toggle("is-zoomed",zoomLevel>1);zoomResetButton.textContent=Math.round(zoomLevel*100)+"%";zoomOutButton.disabled=zoomLevel<=1;zoomInButton.disabled=zoomLevel>=4}
