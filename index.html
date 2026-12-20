@@ -82,14 +82,26 @@
   </style>
   <script>
     (function(){
+      const key="portfolio-scroll-position-before-reload";
       const navigation=performance.getEntriesByType("navigation")[0];
-      if(!navigation||navigation.type!=="reload")return;
-      if("scrollRestoration" in history)history.scrollRestoration="manual";
-      if(location.hash)history.replaceState(null,"",location.pathname+location.search);
-      window.addEventListener("pageshow",function(){
-        window.scrollTo(0,0);
-        if("scrollRestoration" in history)history.scrollRestoration="auto";
-      },{once:true});
+      let savedPosition=null;
+      try{
+        if(navigation&&navigation.type==="reload"){
+          const saved=JSON.parse(sessionStorage.getItem(key)||"null");
+          if(saved&&saved.url===location.href&&Number.isFinite(saved.y))savedPosition=saved.y;
+        }
+        sessionStorage.removeItem(key);
+      }catch(error){}
+      if(savedPosition!==null){
+        if("scrollRestoration" in history)history.scrollRestoration="manual";
+        window.addEventListener("pageshow",function(){
+          window.scrollTo(0,savedPosition);
+          if("scrollRestoration" in history)history.scrollRestoration="auto";
+        },{once:true});
+      }
+      window.addEventListener("pagehide",function(){
+        try{sessionStorage.setItem(key,JSON.stringify({url:location.href,y:window.scrollY}))}catch(error){}
+      });
     })();
   </script>
 </head>
